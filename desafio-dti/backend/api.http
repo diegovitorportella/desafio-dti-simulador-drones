@@ -1,0 +1,9 @@
+### Criar um novo pedido de entrega
+POST http://localhost:3001/pedidos
+Content-Type: application/json
+
+{
+  "customerLocation": { "x": 30, "y": -40 },
+  "weight": 4,
+  "priority": "media"
+}

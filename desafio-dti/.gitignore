@@ -1,0 +1,6 @@
+# Ignorar as dependências do Node
+/backend/node_modules
+/frontend/node_modules
+
+# Arquivos de sistema
+.DS_Store
